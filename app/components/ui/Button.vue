@@ -15,6 +15,7 @@ const button = cva([
     variant: {
       primary: 'bg-primary text-on-primary hover:bg-primary/90',
       secondary: 'border border-line bg-surface text-ink hover:bg-surface-2',
+      ghost: 'text-ink hover:bg-primary-soft',
     },
     size: {
       sm: 'h-9  px-4 text-small',
