@@ -2,7 +2,7 @@
 import withNuxt from './.nuxt/eslint.config.mjs'
 
 export default withNuxt({
-    files: ['**/*.ts', '**/*.vue', 'locales/*.json'],
+    files: ['**/*.ts', '**/*.vue'],
     ignores: ['node_modules', '*.d.ts'],
     rules: {
       'no-empty': 'off',
