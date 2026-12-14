@@ -1,1 +1,11 @@
-{}
+{
+  "hero": {
+    "lines": {
+      "1": "Building Backends,",
+      "2": "Exploring the Depths"
+    },
+    "introduction": "I'm a backend developer passionate about scalable systems and low-level programming. I work mainly with Go, explore Rust and C, and love solving complex problems that go beyond the surface."
+  },
+  "contact-me": "Contact me",
+  "view-work": "View work"
+}
