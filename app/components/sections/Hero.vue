@@ -1,58 +1,109 @@
+<script setup lang="ts">
+const { locale } = useI18n();
+</script>
+
 <template>
-  <div>
-    <SectionsNavbar class="mt-4" />
+  <header id="home" class="grid min-h-[100dvh] grid-cols-1 items-center gap-10 pb-16 pt-36 [container-type:inline-size] md:grid-cols-[7fr_5fr]">
+    <div class="">
+      <h1 class="hero-title text-display rtl:font-arad font-black leading-16">
+        <div class="flex flex-col gap-1">
+          <UiSplitText 
+            :text="$t('hero.lines.1')"
+            :effect="locale == 'en' ? 'wave' : 'pop'"
+            :split-type="locale == 'en' ? 'chars' : 'words'"
+            :delay="20"
+            :duration="locale == 'en' ? 0.25 : 0.6"
+            stagger-from="start"
+            trigger="load"
+            hover-effect="lift"
+            :threshold="0"
+            text-align="start"
+          />
 
-    <header class="grid min-h-[calc(100dvh-5rem)] grid-cols-1 items-center gap-10 pt-12 md:grid-cols-[7fr_5fr]">
-      <div>
-        <h1 class="text-display">
-          <span class="hero-line"><span>{{ $t('hero.lines.1') }}</span></span>
-          <span class="hero-line"><span>{{ $t('hero.lines.2') }}</span></span>
-        </h1>
-
-        <p class="mt-6 max-w-[44ch] text-body-lg text-muted">
-          {{ $t('hero.introduction') }}
-        </p>
-
-        <div class="mt-8 flex flex-wrap gap-3">
-          <UiButton size="lg" to="#">
-            {{ $t('contact-me') }}
-          </UiButton>
-          <UiButton size="lg" variant="secondary" to="#">
-            {{ $t('view-work') }}
-          </UiButton>
+          <UiSplitText 
+            :text="$t('hero.lines.2')"
+            :effect="locale == 'en' ? 'wave' : 'pop'"
+            :split-type="locale == 'en' ? 'chars' : 'words'"
+            :delay="50"
+            :duration="locale == 'en' ? 0.25 : 0.6"
+            stagger-from="start"
+            trigger="load"
+            hover-effect="lift"
+            :threshold="0"
+            text-align="start"
+          />
         </div>
-      </div>
+      </h1>
 
-      <img src="/img/me.webp" class="hero-portrait flex aspect-[4/5] items-center justify-center overflow-hidden rounded-sheet bg-surface-2" alt="An image of Amirhossein Fazli.">
-    </header>
-  </div>
+      <UiSplitText
+        :text="$t('hero.introduction')"
+        class-name="mt-6 max-w-[44ch] text-body-lg text-muted"
+        effect="wave"
+        :duration="0.9"
+        trigger="load"
+        split-type="lines"
+        text-align="start"
+        tag="p"
+      />
+
+      <div class="mt-8 flex flex-wrap gap-3 fade-in-up-anime">
+        <UiButton size="lg">
+          {{ $t('contact-me') }}
+        </UiButton>
+        <UiButton size="lg" variant="secondary">
+          {{ $t('view-work') }}
+        </UiButton>
+      </div>
+    </div>
+
+    <UiMagnet
+      :tilt="5"
+      :magnet-strength="10"
+    >
+      <div class="hero-image relative aspect-[4/5] overflow-hidden rounded-sheet bg-surface-2">
+        <img
+          src="/img/me.webp"
+          :alt="$t('hero.hero-image-alt')"
+          width="1600"
+          height="2000"
+          fetchpriority="high"
+          class="h-full w-full object-cover"
+        >
+
+        <div class="pointer-events-none absolute inset-0 bg-primary opacity-55 mix-blend-multiply" aria-hidden="true" />
+      </div>
+    </UiMagnet>
+  </header>
 </template>
 
 <style scoped>
-.hero-line {
-  display: block;
-  overflow: hidden;
-  padding-bottom: 0.08em;
+@media (min-width: 840px) {
+  .hero-title {
+    font-size: clamp(3rem, 4.9cqw, 5.5rem);
+    white-space: nowrap;
+  }
 }
 
-.hero-line > span {
-  display: block;
-  transform: translateY(110%);
-  animation: hero-line-up 900ms var(--ease-out) both;
-}
-
-.hero-line:nth-child(2) > span {
-  animation-delay: 80ms;
-}
-
-.hero-portrait {
+.hero-image {
   clip-path: inset(12% 12% 12% 12% round var(--radius-sheet));
   animation: hero-portrait-open 1100ms 200ms var(--ease-out) both;
 }
 
-@keyframes hero-line-up {
+.fade-in-up-anime {
+  animation: fadeInUp 0.9s;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    -webkit-transform: translate3d(0, 100%, 0);
+    transform: translate3d(0, 100%, 0);
+  }
+
   to {
-    transform: none;
+    opacity: 1;
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
   }
 }
 
@@ -63,12 +114,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-line > span {
-    animation: none;
-    transform: none;
-  }
-
-  .hero-portrait {
+  .hero-image {
     animation: none;
     clip-path: inset(0 round var(--radius-sheet));
   }
