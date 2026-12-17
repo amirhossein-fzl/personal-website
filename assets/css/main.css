@@ -1,6 +1,14 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
+@font-face {
+	font-family: Arad;
+	font-style: normal;
+	font-weight: normal;
+	src: url('/fonts/AradNL-ExtraBold.woff2') format('woff2');	
+  font-display: fallback; 
+}
+
 @theme {
   --breakpoint-*: initial;
   --breakpoint-sm: 37.5rem;
@@ -11,6 +19,7 @@
   --font-display: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, monospace;
+  --font-arad: "Arad";
 
   --radius-field: 1rem;
   --radius-card: 1.25rem;
