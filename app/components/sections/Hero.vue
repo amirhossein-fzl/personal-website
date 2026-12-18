@@ -70,7 +70,7 @@ const { locale } = useI18n();
           class="h-full w-full object-cover"
         >
 
-        <div class="pointer-events-none absolute inset-0 bg-primary opacity-55 mix-blend-multiply" aria-hidden="true" />
+        <div class="pointer-events-none absolute inset-0" aria-hidden="true" />
       </div>
     </UiMagnet>
   </header>
