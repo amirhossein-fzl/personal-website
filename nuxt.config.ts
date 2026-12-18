@@ -3,7 +3,7 @@ import path from 'path'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  modules: ['@nuxtjs/mcp-toolkit', '@pinia/nuxt', '@nuxtjs/i18n', '@nuxt/test-utils/module', '@nuxt/eslint'],
+  modules: ['@nuxtjs/mcp-toolkit', '@pinia/nuxt', '@nuxtjs/i18n', '@nuxt/test-utils/module', '@nuxt/eslint', '@nuxt/icon/module'],
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   runtimeConfig: {
