@@ -8,5 +8,10 @@
     "hero-image-alt": "A picture of Amirhossein Fazli"
   },
   "contact-me": "Contact me",
-  "view-work": "View work"
+  "view-work": "View work",
+  "home": {
+    "skills": {
+      "title": "Skills"
+    }
+  }
 }
