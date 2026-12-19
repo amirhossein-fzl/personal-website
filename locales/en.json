@@ -57,6 +57,18 @@
           "description": "Compulsory military service according to Iranian laws."
         }
       }
+    },
+    "contact": {
+      "title1": "Have a project",
+      "title2": "in mind?",
+      "lead": "Tell me what you are building and where it hurts. I reply to every serious enquiry myself."
+    },
+    "footer": {
+      "rights": "© {year} Amirhossein Fazli",
+      "top": "Back to top",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "email": "Email"
     }
   }
 }
