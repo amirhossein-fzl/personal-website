@@ -39,6 +39,24 @@
         "title": "Bit24 cryptocurrency exchange",
         "summary": "Bit24 is one of the online exchanges for buying and selling digital currency in Iran, which started its activity in 2018 and provides the possibility of trading cryptocurrencies with Rials around the clock."
       }
+    },
+    "experience": {
+      "title": "Experience, in order",
+      "intro": "The path so far, newest first. Each step added a layer: language, then systems, then responsibility.",
+      "items": {
+        "bit24": {
+          "range": "Dec 2023 - Oct 2025",
+          "company": "Bit24",
+          "role": "Backend developer - Full-time",
+          "description": "Contribute to the development of microservices of the bit24 project in PHP and Laravel stack."
+        },
+        "military-service": {
+          "range": "Oct 2025 - Dec 2026",
+          "company": "Armed forces of iran - Full-time",
+          "role": "Military service",
+          "description": "Compulsory military service according to Iranian laws."
+        }
+      }
     }
   }
 }
