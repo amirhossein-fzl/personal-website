@@ -31,6 +31,14 @@
         "title": "Devops & Infrastructure",
         "description": "Designing and maintaining containerized infrastructure, automated deployment pipelines, and resilient services — with a focus on reliability and team productivity."
       }
+    },
+    "work": {
+      "title": "Recent projects",
+      "viewProject": "View project",
+      "bit24": {
+        "title": "Bit24 cryptocurrency exchange",
+        "summary": "Bit24 is one of the online exchanges for buying and selling digital currency in Iran, which started its activity in 2018 and provides the possibility of trading cryptocurrencies with Rials around the clock."
+      }
     }
   }
 }
