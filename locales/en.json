@@ -11,7 +11,26 @@
   "view-work": "View work",
   "home": {
     "skills": {
-      "title": "Skills"
+      "title": "Skills",
+      "keywords":{
+        "tools": "tools"
+      },
+      "backend": {
+        "title": "Back-end",
+        "description": "I develop scalable APIs. from clean architecture to high-throughput, concurrent workloads."
+      },
+      "frontend": {
+        "title": "Front-end",
+        "description": "Vue and React interfaces for the products I build, modern, responsive and optimized."
+      },
+      "database": {
+        "title": "Database",
+        "description": "Data storing, fast data retrieval and caching. Selection based on project needs. Not a habit."
+      },
+      "devops-and-infrastructure": {
+        "title": "Devops & Infrastructure",
+        "description": "Designing and maintaining containerized infrastructure, automated deployment pipelines, and resilient services — with a focus on reliability and team productivity."
+      }
     }
   }
 }
