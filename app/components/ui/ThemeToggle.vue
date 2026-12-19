@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { onMounted } from 'vue';
-import { PhSun, PhMoon, PhDesktop } from '@phosphor-icons/vue';
 import { Primitive } from 'reka-ui';
 import { useThemeStore, type Mode } from '~~/stores/theme';
 
@@ -41,8 +40,8 @@ as="button"
 type="button" :aria-label="nextLabel" class="inline-flex items-center justify-center size-11 rounded-full border border-line
            bg-surface text-ink hover:bg-surface-2 transition-colors duration-[var(--dur-fast)] cursor-pointer
            active:scale-[.97]" @click="cycle">
-    <PhSun v-if="theme.mode === 'light'" :size="20" weight="regular" />
-    <PhMoon v-else-if="theme.mode === 'dark'" :size="20" weight="regular" />
-    <PhDesktop v-else :size="20" weight="regular" />
+    <Icon v-if="theme.mode === 'light'" name="ph:sun" size="20" mode="svg" />
+    <Icon v-else-if="theme.mode === 'dark'" name="ph:moon" size="20" mode="svg" />
+    <Icon v-else name="ph:desktop" size="20" mode="svg" />
   </Primitive>
 </template>
