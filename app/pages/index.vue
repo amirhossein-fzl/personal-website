@@ -1,7 +1,22 @@
 <script setup lang="ts">
+const { t } = useI18n();
 
+useSeoMeta({
+  title: () => 'Amirhossein fazli',
+  description: () => t('hero.introduction'),
+});
 </script>
 
 <template>
-  <h1>Home page!</h1>
+  <div>
+    <SectionsNavbar />
+
+    <main id="main" class="container-page">
+      <SectionsHero />
+      <SectionsSkills />
+      <SectionsSelectedWork />
+      <SectionsExperience />
+      <SectionsContactFooter />
+    </main>
+  </div>
 </template>

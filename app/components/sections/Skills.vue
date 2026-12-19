@@ -97,9 +97,9 @@ const skills = {
 </script>
 
 <template>
-  <h2 class="rtl:font-arad">{{ $t('home.skills.title') }}</h2>
-  <section class="mt-8 mb-6">
-    <div class="grid grid-cols-1 gap-0">
+  <section class="scroll-mt-24">
+    <h2 class="rtl:font-arad">{{ $t('home.skills.title') }}</h2>
+    <div class="grid grid-cols-1 gap-0 mt-8">
       <SectionsSkillCategory
         :title="$t('home.skills.backend.title')"
         :description="$t('home.skills.backend.description')" :skills="skills.backEnd" 
