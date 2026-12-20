@@ -10,6 +10,7 @@ import {
   DialogTrigger,
   Primitive,
 } from 'reka-ui';
+import { navigateToElement } from '~~/utils/navigate';
 
 const navLinks = [
   { id: 'home', label: 'home.nav.home' },
@@ -46,10 +47,7 @@ function updateActiveSection() {
 }
 
 function navigateToSection(id: string) {
-  document.getElementById(id)?.scrollIntoView({
-    behavior: 'smooth',
-    block: 'start',
-  });
+  navigateToElement(id);
 
   menuOpen.value = false;
 }
