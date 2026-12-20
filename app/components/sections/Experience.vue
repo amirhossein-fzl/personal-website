@@ -105,9 +105,6 @@ onBeforeUnmount(() => {
       <p class="mt-3 text-muted">
         {{ $t('home.experience.intro') }}
       </p>
-      <p class="sr-only">
-        {{ $t('home.experience.sampleNote') }}
-      </p>
     </div>
 
     <div class="relative ps-10 sm:ps-14">
