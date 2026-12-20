@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { navigateToElement } from '~~/utils/navigate';
+
 const { locale } = useI18n();
 </script>
 
@@ -47,10 +49,10 @@ const { locale } = useI18n();
       />
 
       <div class="mt-8 flex flex-wrap gap-3 fade-in-up-anime">
-        <UiButton size="lg">
+        <UiButton size="lg" @click="() => navigateToElement('contact')">
           {{ $t('contact-me') }}
         </UiButton>
-        <UiButton size="lg" variant="secondary">
+        <UiButton size="lg" variant="secondary" @click="() => navigateToElement('work')">
           {{ $t('view-work') }}
         </UiButton>
       </div>
