@@ -27,7 +27,7 @@ const props = defineProps<SkillCategoryProps>();
         :key="`skill-${i}`"
         class="flex items-center gap-3 py-2 pr-4 pl-2 rounded-xl hover:border hover:border-primary"
       >
-          <Icon :name="skill.icon" size="1.7em" />
+          <Icon :name="skill.icon" size="1.7em" mode="svg" />
         <span class="font-medium leading-4">{{ skill.name }}</span>
       </UiCard>
     </div>
