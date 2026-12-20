@@ -26,6 +26,13 @@ function onMagnet(event: PointerEvent) {
   };
 }
 
+function scrollToTop() {
+  document.getElementById('top')?.scrollIntoView({
+    behavior: 'smooth',
+    block: 'start',
+  });
+}
+
 function resetMagnet() {
   magnetOffset.value = { x: 0, y: 0 };
 }
@@ -98,13 +105,10 @@ onBeforeUnmount(() => {
           </a>
         </li>
         <li>
-          <a
-            href="#home"
-            class="inline-flex h-11 items-center gap-2 rounded-full px-4 text-small font-medium text-primary transition-colors duration-[var(--dur-fast)] hover:bg-primary-soft"
-          >
+          <UiButton variant="ghost" class="text-primary inline-flex items-center gap-2 text-sm" @click="scrollToTop">
             <Icon name="ph:arrow-up" size="18" mode="svg" />
             {{ $t('home.footer.top') }}
-          </a>
+          </UiButton>
         </li>
       </ul>
     </footer>
