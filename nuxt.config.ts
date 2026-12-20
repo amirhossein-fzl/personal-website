@@ -3,7 +3,7 @@ import path from 'path'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  modules: ['@nuxtjs/mcp-toolkit', '@pinia/nuxt', '@nuxtjs/i18n', '@nuxt/test-utils/module', '@nuxt/eslint', '@nuxt/icon/module'],
+  modules: ['@nuxtjs/mcp-toolkit', '@pinia/nuxt', '@nuxtjs/i18n', '@nuxt/test-utils/module', '@nuxt/eslint', '@nuxt/icon/module', '@nuxt/fonts'],
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   app: {
@@ -43,6 +43,15 @@ export default defineNuxtConfig({
       { code: 'fa', name: 'Persian', file: 'fa.json', language: 'fa-IR' },
     ],
     defaultLocale: 'en',
+  },
+  fonts: {
+    families: [
+      { name: 'Bricolage Grotesque', provider: 'google', global: true },
+      { name: 'Geist', provider: 'google', global: true },
+      { name: 'Geist Mono', provider: 'google', global: true },
+      { name: 'Arad', provider: 'local', src: '/fonts/AradNL-ExtraBold.woff2', global: true },
+      { name: 'IRANSansX', provider: 'local', global: true },
+    ],
   },
   alias: {
     '@utils': path.resolve(__dirname, './utils'),

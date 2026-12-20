@@ -1,14 +1,6 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
-@font-face {
-	font-family: Arad;
-	font-style: normal;
-	font-weight: normal;
-	src: url('/fonts/AradNL-ExtraBold.woff2') format('woff2');	
-  font-display: fallback; 
-}
-
 @theme {
   --breakpoint-*: initial;
   --breakpoint-sm: 37.5rem;
@@ -16,10 +8,12 @@
   --breakpoint-lg: 75rem;
   --breakpoint-xl: 100rem;
 
-  --font-display: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
   --font-arad: "Arad";
+  --font-rtl-display: var(--font-arad), ui-sans-serif, system-ui, sans-serif;
+  --font-rtl-sans: "IRANSansX", ui-sans-serif, system-ui, sans-serif;
 
   --radius-field: 1rem;
   --radius-card: 1.25rem;
@@ -108,17 +102,31 @@
     html { scroll-behavior: auto; }
   }
 
+  :lang(en) body {
+    font-family: var(--font-sans);
+  }
+
+  :lang(fa) body {
+    font-family: var(--font-rtl-sans);
+  }
+
   body {
     background-color: var(--bg);
     color: var(--ink);
-    font-family: var(--font-sans);
     font-size: 1rem;
     line-height: 1.6;
     min-height: 100dvh;
   }
 
-  :where(h1, h2, h3, h4, h5, h6) {
+  :lang(en) :where(h1, h2, h3, h4, h5, h6) {
     font-family: var(--font-display);
+  }
+
+  :lang(fa) :where(h1, h2, h3, h4, h5, h6) {
+    font-family: var(--font-rtl-display);
+  }
+
+  :where(h1, h2, h3, h4, h5, h6) {
     font-weight: 700;
     letter-spacing: -0.035em;
     line-height: 1.05;
@@ -130,8 +138,15 @@
   h3 { font-size: 1.5rem; line-height: 1.2; }
   h4 { font-size: 1.25rem; line-height: 1.3; }
 
-  .text-display {
+  :lang(en) .text-display {
     font-family: var(--font-display);
+  }
+
+  :lang(fa) .text-display {
+    font-family: var(--font-rtl-display);
+  }
+
+  .text-display {
     font-size: clamp(3rem, 8.5vw, 7.5rem);
     line-height: 0.92;
     letter-spacing: -0.045em;
