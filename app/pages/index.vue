@@ -2,8 +2,8 @@
 const { t } = useI18n();
 
 useSeoMeta({
-  title: () => 'Amirhossein fazli',
-  description: () => t('hero.introduction'),
+  title: () => t('home.seo.title'),
+  description: () => t('home.seo.description'),
 });
 </script>
 
