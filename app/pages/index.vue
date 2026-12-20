@@ -8,7 +8,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <div>
+  <div id="top" class="flow-root">
     <SectionsNavbar />
 
     <main id="main" class="container-page">

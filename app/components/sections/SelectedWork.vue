@@ -7,7 +7,7 @@ const project_preview = computed(() => `/img/bit24-${isDark.value ? 'dark' : 'li
 </script>
 
 <template>
-  <section class="mt-16">
+  <section id="work" class="mt-16 scroll-mt-24">
     <h2 class="rtl:font-arad">{{ $t(`home.work.title`) }}</h2>
 
     <UiCard as="article" class="group w-[85vw] max-w-[480px] shrink-0 snap-start p-3 transition-colors duration-[var(--dur-base)] hover:border-primary sm:w-[420px] lg:w-[min(560px,58vw)] lg:max-w-none mt-8">

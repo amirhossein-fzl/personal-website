@@ -97,7 +97,7 @@ const skills = {
 </script>
 
 <template>
-  <section class="scroll-mt-24">
+  <section id="skills" class="scroll-mt-24">
     <h2 class="rtl:font-arad">{{ $t('home.skills.title') }}</h2>
     <div class="grid grid-cols-1 gap-0 mt-8">
       <SectionsSkillCategory

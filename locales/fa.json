@@ -10,6 +10,18 @@
   "contact-me": "تماس با من",
   "view-work": "مشاهده کار‌ها",
   "home": {
+    "nav": {
+      "brand": "امیرحسین فضلی",
+      "menu": "منو",
+      "menu-description": "پرش به بخشی از این صفحه.",
+      "open-menu": "باز کردن منو",
+      "close-menu": "بستن منو",
+      "home": "خانه",
+      "skills": "مهارت‌ها",
+      "work": "پروژه‌های اخیر",
+      "experience": "تجربه",
+      "contact": "تماس با من"
+    },
     "skills": {
       "title": "مهارت‌ها",
       "keywords":{

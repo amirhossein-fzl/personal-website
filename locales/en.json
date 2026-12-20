@@ -10,6 +10,18 @@
   "contact-me": "Contact me",
   "view-work": "View work",
   "home": {
+    "nav": {
+      "brand": "Amirhossein Fazli",
+      "menu": "Navigation",
+      "menu-description": "Jump to a section on this page.",
+      "open-menu": "Open navigation menu",
+      "close-menu": "Close navigation menu",
+      "home": "Home",
+      "skills": "Skills",
+      "work": "Recent projects",
+      "experience": "Experience",
+      "contact": "Contact me"
+    },
     "skills": {
       "title": "Skills",
       "keywords":{
