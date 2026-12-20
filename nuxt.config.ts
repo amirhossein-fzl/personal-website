@@ -10,6 +10,17 @@ export default defineNuxtConfig({
     head: {
       charset: 'utf-8',
       viewport: 'width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover',
+      link: [
+        { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' },
+        { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32x32.png' },
+        { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicon-16x16.png' },
+        { rel: 'icon', type: 'image/x-icon', sizes: '16x16', href: '/favicon.ico' },
+        { rel: 'shortcut icon', type: 'image/x-icon', sizes: '16x16', href: '/favicon.ico' },
+        { rel: 'alternate', hreflang: 'en', href: `${process.env.APP_URL}/en` },
+        { rel: 'alternate', hreflang: 'en-US', href: `${process.env.APP_URL}/en` },
+        { rel: 'alternate', hreflang: 'fa', href: `${process.env.APP_URL}/fa` },
+        { rel: 'alternate', hreflang: 'fa-IR', href: `${process.env.APP_URL}/fa` },
+      ],
     },
   },
   runtimeConfig: {
